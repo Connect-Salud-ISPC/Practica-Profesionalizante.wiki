@@ -2,7 +2,7 @@
 
  *Scrum Master:*
 
-* Mingorance Pico, Desirée Rama: desimingo
+* Mingorance Pico, Desirée - Rama: desimingo
 
  *Developer Team:*
 
