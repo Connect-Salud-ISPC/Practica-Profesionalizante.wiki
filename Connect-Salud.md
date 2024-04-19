@@ -3,3 +3,5 @@ Sitio Web de Cuidado de la Salud, Monitoreo de Peso, Información sobre hábitos
 App Turnero Connect Salud
 
 [[Integrantes del Proyecto]]
+
+[[Documentación IEEE-830]]
