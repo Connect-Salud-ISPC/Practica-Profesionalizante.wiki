@@ -1,4 +1,4 @@
-# Wiki del proyecto CONNECT SALUD de Mòdulo Practica profesionalizante
+# Wiki del proyecto CONNECT SALUD del Módulo Práctica profesionalizante
 
 # Connect Salud
 
