@@ -11,5 +11,5 @@
 * Soler, Lucía - Rama: luciasoler
 * Carrazan, María José - Rama: maria-carrazan
 * Astarito, Celeste - Rama:
-* De Nieto, Gabriel - Rama:
+* De Nieto, Gabriel - Rama: gabriel-nieto
 
