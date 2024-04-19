@@ -1,7 +1,11 @@
 Integramos este proyecto:
-Scrum Master:
+
+* * Scrum Master:
+
 * Mingorance Pico, Desirée Rama: desimingo
-Developer Team:
+
+* * Developer Team:
+
 * Sanchez Escudero, Samira - Rama: samira-sanchez
 * Coronel, Ediberto Enrique - Rama: ediberto
 * Soler, Lucía - Rama: luciasoler
