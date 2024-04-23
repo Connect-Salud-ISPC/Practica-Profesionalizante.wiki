@@ -1,5 +1,13 @@
 Fecha de cierre: 26/04/2024
 
+**DAILY:**
+
+**REVIEW:**
+
+**RETROSPECTIVE:**
+
+**NOVEDADES DEL EQUIPO:**
+
 Una vez conformados los grupos y definido la organización y repositorio en github, deberán:
 
 1- Definir los roles de los miembros del equipo Scrum (Scrum master y Developer team). Documentar en la Wiki del Proyecto.
