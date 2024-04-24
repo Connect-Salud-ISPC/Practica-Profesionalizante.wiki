@@ -6,10 +6,10 @@
 
  *Developer Team:*
 
-* Sanchez Escudero, Samira - Rama: samira-sanchez
+* Sanchez Escudero, Samira - Rama: samira
 * Coronel, Ediberto Enrique - Rama: ediberto
 * Soler, Lucía - Rama: luciasoler
 * Carrazan, María José - Rama: maria-carrazan
-* Astarito, Celeste - Rama:
+* Astarito, Celeste - Rama: celeste-astarito
 * De Nieto, Gabriel - Rama: gabriel-nieto
 
