@@ -4,4 +4,5 @@
 * Comenzamos a definir la documentación del proyecto utilizando el documento IEEE830.
 * Establecimos un proyecto estilo kanban en Github y asignamos responsabilidades para la creación del mapa del sitio.
 * Organizamos la estructura de páginas en la Wiki del repositorio para documentar información esencial.
+
 ![](https://drive.google.com/file/d/1St7IT07uOatWEu8dTKtryl-fM4QsTsiQ/view?usp=drive_link)
