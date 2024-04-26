@@ -7,8 +7,11 @@ Somos un grupo de estudiantes del ISPC cohorte 2022 que realizamos el proyecto d
 * App Turnero Connect Salud
 
 Basada en repositorios de la organización: 
+
 https://github.com/Connect-Salud-ISPC
+
 https://github.com/jhonnymonte/Fullstack-ISPC-2022
+
 https://github.com/samirasanchez1/Proyecto-Integrador-ISPC
 
 [[Integrantes del Proyecto]]
