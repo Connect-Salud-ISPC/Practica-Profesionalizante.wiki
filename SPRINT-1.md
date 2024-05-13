@@ -2,7 +2,7 @@
 
 [[SPRINT 1 - DAILY 10-05-2024]]
 
-[[Daily 10‐05‐2024 Meet revisando codigo de sitio]]
+[[Daily 10‐05‐2024 Meet revisando codigo de sitio.]]
 
 [[Daily 10‐05‐24 Trabajando en el Frontend]]
 
