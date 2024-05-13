@@ -1,4 +1,6 @@
-*Integramos este proyecto:*
+*Integramos este proyecto:
+
+Se trabaja en rama DEVELOP y se suben finalmente a MAIN
 
  *Scrum Master:*
 
