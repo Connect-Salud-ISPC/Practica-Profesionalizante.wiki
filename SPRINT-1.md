@@ -1,6 +1,8 @@
  DURACIÓN: 29/04 al 13/05
 
 [[SPRINT 1 - DAILY 10-05-2024]]
+[[Daily 10‐05‐2024 Meet revisando codigo de sitio]]
+[[Daily 10‐05‐24 Trabajando en el Frontend]]
 
 **REVIEW:**
 * Logramos importantes avances en la implementación tanto del FrontEnd como del backend de nuestro proyecto.
