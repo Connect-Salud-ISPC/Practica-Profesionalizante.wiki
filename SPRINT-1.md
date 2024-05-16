@@ -6,7 +6,7 @@
 
 [[Daily 10‐05‐24 Trabajando en el Frontend]]
 
-[[SPRINT - 1 DAILY 13 05 2024]]
+[[SPRINT 1 DAILY 13 05 2024]]
 
 **REVIEW:**
 * Logramos importantes avances en la implementación tanto del FrontEnd como del backend de nuestro proyecto.
