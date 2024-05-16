@@ -8,6 +8,9 @@
 
 [[SPRINT 1 DAILY 13 05 2024]]
 
+[[Tablero Mural -Sprint 1]
+
+
 **REVIEW:**
 * Logramos importantes avances en la implementación tanto del FrontEnd como del backend de nuestro proyecto.
 * Hemos completado con éxito la creación de los componentes esenciales del FrontEnd y hemos garantizado su funcionalidad de acuerdo con los requisitos establecidos.
