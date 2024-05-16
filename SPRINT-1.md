@@ -8,7 +8,7 @@
 
 [[SPRINT 1 DAILY 13 05 2024]]
 
-[[Tablero Mural -Sprint 1]
+[[Tablero Mural]]
 
 
 **REVIEW:**
