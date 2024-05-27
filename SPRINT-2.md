@@ -1,6 +1,6 @@
 DURACION: 20/05 al 03/06
 
-**DAILY:**
+[[SPRINT 2 - DAILY 23-05-2024]]
 
 **REVIEW:**
 
