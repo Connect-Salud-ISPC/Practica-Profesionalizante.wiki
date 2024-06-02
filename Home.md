@@ -18,6 +18,11 @@ https://github.com/samirasanchez1/Proyecto-Integrador-ISPC
 
 [[Documentación IEEE-830]]
 
+[[Testing:  Casos de Prueba Sitio Web Connect Salud]]
+
+[[Testing:  Casos de Prueba App Móvil Turnero Connect Salud]]
+
+
 [[SPRINT 0]]
 
 [[SPRINT 1]]
