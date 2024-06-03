@@ -22,6 +22,7 @@ https://github.com/samirasanchez1/Proyecto-Integrador-ISPC
 
 [[Testing:  Casos de Prueba App Móvil Turnero Connect Salud]]
 
+[[Accesibilidad en Sitio Web y App]]
 
 [[SPRINT 0]]
 
