@@ -41,3 +41,10 @@ Qué se puede mejorar:
 * La estética y accesibilidad de la aplicación fueron significativamente mejoradas, proporcionando una mejor experiencia de usuario.
 * Se completó la documentación necesaria, asegurando la transparencia y facilidad de seguimiento del proyecto.
 
+**CONCLUSIÓN:**
+* El proyecto Connect Salud ha cumplido con todos los objetivos planteados y se ha entregado con éxito.
+* El equipo está orgulloso del trabajo realizado y de las funcionalidades implementadas.
+* Los próximos pasos incluyen la entrega oficial del proyecto y exposición oral.
+
+**Connect Salud es el resultado de un esfuerzo colaborativo y dedicado del equipo. Agradecemos a todos los miembros por su compromiso y profesionalismo. Esperamos que esta plataforma sea de gran utilidad para los usuarios y contribuya significativamente a su bienestar y salud.** 
+
