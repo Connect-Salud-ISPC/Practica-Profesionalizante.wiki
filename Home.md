@@ -18,6 +18,8 @@ https://github.com/samirasanchez1/Proyecto-Integrador-ISPC
 
 [[Documentación IEEE-830]]
 
+[[ELEVATOR PITCH]]
+
 [[Testing:  Casos de Prueba Sitio Web Connect Salud]]
 
 [[Testing:  Casos de Prueba App Móvil Turnero Connect Salud]]
